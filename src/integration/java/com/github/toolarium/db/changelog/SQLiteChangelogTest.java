@@ -8,7 +8,6 @@ package com.github.toolarium.db.changelog;
 import java.io.File;
 import javax.sql.DataSource;
 import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.io.TempDir;
 import org.sqlite.SQLiteDataSource;
 
@@ -19,7 +18,6 @@ import org.sqlite.SQLiteDataSource;
  *
  * @author patrick
  */
-@Tag("integration")
 public class SQLiteChangelogTest extends AbstractChangelogIntegrationTest {
     @TempDir
     private File tempDir;

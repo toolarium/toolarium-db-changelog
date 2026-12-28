@@ -10,7 +10,6 @@ import javax.sql.DataSource;
 import org.apache.derby.jdbc.EmbeddedDataSource;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Tag;
 
 
 /**
@@ -18,7 +17,6 @@ import org.junit.jupiter.api.Tag;
  *
  * @author patrick
  */
-@Tag("integration")
 public class DerbyChangelogTest extends AbstractChangelogIntegrationTest {
     /** Discard stream for Derby log output. */
     public static final OutputStream DEV_NULL = OutputStream.nullOutputStream();

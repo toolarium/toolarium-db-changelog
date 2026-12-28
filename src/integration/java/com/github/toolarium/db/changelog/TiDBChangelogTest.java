@@ -7,7 +7,6 @@ package com.github.toolarium.db.changelog;
 
 import com.mysql.cj.jdbc.MysqlDataSource;
 import javax.sql.DataSource;
-import org.junit.jupiter.api.Tag;
 import org.testcontainers.junit.jupiter.Container;
 import org.testcontainers.junit.jupiter.Testcontainers;
 import org.testcontainers.tidb.TiDBContainer;
@@ -19,8 +18,7 @@ import org.testcontainers.tidb.TiDBContainer;
  *
  * @author patrick
  */
-@Tag("integration")
-@Testcontainers(disabledWithoutDocker = true)
+@Testcontainers
 public class TiDBChangelogTest extends AbstractChangelogIntegrationTest {
 
     @Container

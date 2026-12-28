@@ -7,7 +7,6 @@ package com.github.toolarium.db.changelog;
 
 import com.ibm.db2.jcc.DB2SimpleDataSource;
 import javax.sql.DataSource;
-import org.junit.jupiter.api.Tag;
 import org.testcontainers.containers.Db2Container;
 import org.testcontainers.junit.jupiter.Container;
 import org.testcontainers.junit.jupiter.Testcontainers;
@@ -19,8 +18,7 @@ import org.testcontainers.junit.jupiter.Testcontainers;
  *
  * @author patrick
  */
-@Tag("integration")
-@Testcontainers(disabledWithoutDocker = true)
+@Testcontainers
 public class DB2ChangelogTest extends AbstractChangelogIntegrationTest {
 
     @Container

@@ -6,7 +6,6 @@
 package com.github.toolarium.db.changelog;
 
 import javax.sql.DataSource;
-import org.junit.jupiter.api.Tag;
 import org.mariadb.jdbc.MariaDbDataSource;
 import org.testcontainers.containers.MariaDBContainer;
 import org.testcontainers.junit.jupiter.Container;
@@ -18,8 +17,7 @@ import org.testcontainers.junit.jupiter.Testcontainers;
  *
  * @author patrick
  */
-@Tag("integration")
-@Testcontainers(disabledWithoutDocker = true)
+@Testcontainers
 public class MariaDBChangelogTest extends AbstractChangelogIntegrationTest {
 
     @Container

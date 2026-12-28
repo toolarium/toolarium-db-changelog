@@ -1094,7 +1094,7 @@ ALTER TABLE users ADD COLUMN email VARCHAR(255);</code></pre>
 <!-- DATABASES -->
 <section id="databases">
 <h2>Supported Databases</h2>
-<p>The following databases are integration tested via Testcontainers on every build:</p>
+<p>The following databases are integration tested, embedded or in containers (Testcontainers):</p>
 
 <h3>Integration tested</h3>
 <table>
@@ -1115,7 +1115,7 @@ ALTER TABLE users ADD COLUMN email VARCHAR(255);</code></pre>
   <tr><td><code>YugabyteDB</code></td><td>yugabytedb/yugabyte:2.18.7.0</td><td>Full support, PostgreSQL wire-compatible</td></tr>
 </table>
 
-<p>Run integration tests with: <code>source cb --setenv &amp;&amp; cb -Pintegration</code></p>
+<p>Run integration tests with: <code>cb integration</code> (needs a running container engine)</p>
 
 <h3>Additional databases (via generic ANSI SQL, not tested)</h3>
 <p>The generic SQL generator produces standard ANSI SQL that works on any JDBC-compliant database. The following ANSI SQL-compliant databases are expected to work but have not been integration tested:</p>

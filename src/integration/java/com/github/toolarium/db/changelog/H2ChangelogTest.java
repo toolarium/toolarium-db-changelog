@@ -8,7 +8,6 @@ package com.github.toolarium.db.changelog;
 import javax.sql.DataSource;
 import org.h2.jdbcx.JdbcDataSource;
 import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Tag;
 
 
 /**
@@ -16,7 +15,6 @@ import org.junit.jupiter.api.Tag;
  *
  * @author patrick
  */
-@Tag("integration")
 public class H2ChangelogTest extends AbstractChangelogIntegrationTest {
     private JdbcDataSource dataSource;
 

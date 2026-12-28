@@ -6,7 +6,6 @@
 package com.github.toolarium.db.changelog;
 
 import javax.sql.DataSource;
-import org.junit.jupiter.api.Tag;
 import org.postgresql.ds.PGSimpleDataSource;
 import org.testcontainers.containers.PostgreSQLContainer;
 import org.testcontainers.junit.jupiter.Container;
@@ -18,8 +17,7 @@ import org.testcontainers.junit.jupiter.Testcontainers;
  *
  * @author patrick
  */
-@Tag("integration")
-@Testcontainers(disabledWithoutDocker = true)
+@Testcontainers
 public class PostgreSQLChangelogTest extends AbstractChangelogIntegrationTest {
 
     @Container

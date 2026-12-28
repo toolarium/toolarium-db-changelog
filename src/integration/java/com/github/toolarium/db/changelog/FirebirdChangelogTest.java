@@ -7,7 +7,6 @@ package com.github.toolarium.db.changelog;
 
 import javax.sql.DataSource;
 import org.firebirdsql.ds.FBSimpleDataSource;
-import org.junit.jupiter.api.Tag;
 import org.testcontainers.containers.GenericContainer;
 import org.testcontainers.junit.jupiter.Container;
 import org.testcontainers.junit.jupiter.Testcontainers;
@@ -18,8 +17,7 @@ import org.testcontainers.junit.jupiter.Testcontainers;
  *
  * @author patrick
  */
-@Tag("integration")
-@Testcontainers(disabledWithoutDocker = true)
+@Testcontainers
 public class FirebirdChangelogTest extends AbstractChangelogIntegrationTest {
     private static final int FIREBIRD_PORT = 3050;
 
